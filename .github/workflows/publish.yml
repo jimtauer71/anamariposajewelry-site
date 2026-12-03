@@ -12,6 +12,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  issues: write
 
 concurrency:
   group: pages
@@ -63,3 +64,12 @@ jobs:
       - id: deployment_retry
         if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
+
+      - name: Email Jim if the site didn't publish
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "${{ github.repository }}" \
+            --title "Website update didn't publish" \
+            --body "A change didn't make it to the live site. Open ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }} and click Re-run jobs, then Re-run all jobs. Close this issue once it's green."
