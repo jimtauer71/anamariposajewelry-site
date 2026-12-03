@@ -32,10 +32,35 @@ var FORM_ENDPOINT = '';
       if (Math.abs(r - 0.75) > 0.04) { img.classList.add('fit'); }
     });
     btn.appendChild(img);
+    if (p.sold) {
+      /* SOLD label on the corner of the photo */
+      var badge = document.createElement('span');
+      badge.className = 'sold-badge';
+      badge.textContent = 'SOLD';
+      btn.appendChild(badge);
+      li.classList.add('is-sold');
+    }
     li.appendChild(btn);
     var h = document.createElement('h3');
     h.textContent = p.title || '';
     li.appendChild(h);
+    if (p.price || p.sold) {
+      /* price line; sold pieces keep their price, with SOLD beside it */
+      var pr = document.createElement('p');
+      pr.className = 'price';
+      if (p.price) {
+        var amt = document.createElement('span');
+        amt.textContent = p.price;
+        pr.appendChild(amt);
+      }
+      if (p.sold) {
+        var tag = document.createElement('span');
+        tag.className = 'sold-tag';
+        tag.textContent = 'SOLD';
+        pr.appendChild(tag);
+      }
+      li.appendChild(pr);
+    }
     if (p.description) {
       var d = document.createElement('p');
       d.textContent = p.description;
