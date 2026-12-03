@@ -1,342 +1,435 @@
 [
   {
-    "title": "Long Gemstone and Rosary Link Necklace - SOLD",
+    "title": "Long Gemstone and Rosary Link Necklace",
     "category": "necklaces",
+    "sold": true,
     "image": "/images/pieces/stone-necklaces-long-gemstone-and-rosary-link-necklace.jpg"
   },
   {
-    "title": "Mixed Stone Lariat & Earrings Set - AVAILABLE - $150.00",
+    "title": "Mixed Stone Lariat & Earrings Set",
     "category": "necklaces",
+    "price": "$150.00",
+    "sold": false,
     "image": "/images/pieces/stone-necklaces-mixed-stone-lariat-earrings-set.jpg"
   },
   {
-    "title": "Three Pearl Necklace - SOLD",
+    "title": "Three Pearl Necklace",
     "category": "necklaces",
+    "sold": true,
     "image": "/images/pieces/stone-necklaces-three-pearl-necklace.jpg"
   },
   {
-    "title": "Labradorite Necklace Set - SOLD",
+    "title": "Labradorite Necklace Set",
     "category": "necklaces",
+    "sold": true,
     "image": "/images/pieces/stone-necklaces-labradorite-necklace-set.jpg"
   },
   {
-    "title": "Brass & Gemstone Rosary Link Necklace - SOLD",
+    "title": "Brass & Gemstone Rosary Link Necklace",
     "category": "necklaces",
+    "sold": true,
     "image": "/images/pieces/stone-necklaces-brass-gemstone-rosary-link-necklace.jpg"
   },
   {
-    "title": "Garnet, Pearl, and Sterling Bead Necklace - $50.00 - SOLD",
+    "title": "Garnet, Pearl, and Sterling Bead Necklace",
     "category": "necklaces",
+    "price": "$50.00",
+    "sold": true,
     "image": "/images/pieces/stone-necklaces-garnet-pearl-and-sterling-bead-necklace.jpg"
   },
   {
-    "title": "Labradorite & Sterling Bead Necklace - SOLD",
+    "title": "Labradorite & Sterling Bead Necklace",
     "category": "necklaces",
+    "sold": true,
     "image": "/images/pieces/stone-necklaces-labradorite-sterling-bead-necklace.jpg"
   },
   {
-    "title": "Moonstone Teardrop Necklace - SOLD",
+    "title": "Moonstone Teardrop Necklace",
     "category": "necklaces",
+    "sold": true,
     "image": "/images/pieces/stone-necklaces-moonstone-teardrop-necklace.jpg"
   },
   {
-    "title": "Moss Agate, Tree Agate, and Glass Bead Necklace - SOLD",
+    "title": "Moss Agate, Tree Agate, and Glass Bead Necklace",
     "category": "necklaces",
+    "sold": true,
     "image": "/images/pieces/stone-necklaces-moss-agate-tree-agate-and-glass-bead-necklace.jpg"
   },
   {
-    "title": "Rectangle and Rondelle Moonstone Necklace -SOLD",
+    "title": "Rectangle and Rondelle Moonstone Necklace",
     "category": "necklaces",
+    "sold": true,
     "image": "/images/pieces/stone-necklaces-rectangle-and-rondelle-moonstone-necklace.jpg"
   },
   {
     "title": "Rainbow Gemstone Bracelets",
     "category": "bracelets",
+    "sold": false,
     "image": "/images/pieces/stone-bracelets-rainbow-gemstone-bracelets.jpg"
   },
   {
     "title": "Fancy Jasper Set",
     "category": "bracelets",
+    "sold": false,
     "image": "/images/pieces/stone-bracelets-fancy-jasper-set.jpg"
   },
   {
     "title": "Chrysocolla Bar and Apatite Set",
     "category": "bracelets",
+    "sold": false,
     "image": "/images/pieces/stone-bracelets-chrysocolla-bar-and-apatite-set.jpg"
   },
   {
     "title": "Tree Agate & Moss Agate Set",
     "category": "bracelets",
+    "sold": false,
     "image": "/images/pieces/stone-bracelets-tree-agate-moss-agate-set.jpg"
   },
   {
     "title": "Faceted Chakra Set",
     "category": "bracelets",
+    "sold": false,
     "image": "/images/pieces/stone-bracelets-faceted-chakra-set.jpg"
   },
   {
     "title": "Gemstone & Curved Bar Bracelets",
     "category": "bracelets",
+    "sold": false,
     "image": "/images/pieces/stone-bracelets-gemstone-curved-bar-bracelets.jpg"
   },
   {
     "title": "Gemstone Focal Bracelets",
     "category": "bracelets",
+    "sold": false,
     "image": "/images/pieces/stone-bracelets-gemstone-focal-bracelets.jpg"
   },
   {
     "title": "Gemstone Triangle Double Bracelet",
     "category": "bracelets",
+    "sold": false,
     "image": "/images/pieces/stone-bracelets-gemstone-triangle-double-bracelet.jpg"
   },
   {
     "title": "Snowflake Jasper Bracelet",
     "category": "bracelets",
+    "sold": false,
     "image": "/images/pieces/stone-bracelets-img-0669.jpg"
   },
   {
     "title": "Large Beaded Bracelets",
     "category": "bracelets",
+    "sold": false,
     "image": "/images/pieces/stone-bracelets-large-beaded-bracelets.jpg"
   },
   {
     "title": "Ocean Jasper & Green Tourmaline Set",
     "category": "bracelets",
+    "sold": false,
     "image": "/images/pieces/stone-bracelets-ocean-jasper-green-tourmaline-set.jpg"
   },
   {
     "title": "Purple Quartz Set",
     "category": "bracelets",
+    "sold": false,
     "image": "/images/pieces/stone-bracelets-purple-quartz-set.jpg"
   },
   {
     "title": "Rose Quartz Set",
     "category": "bracelets",
+    "sold": false,
     "image": "/images/pieces/stone-bracelets-rose-quartz-set.jpg"
   },
   {
     "title": "Sunstone & Sesame Jasper Set",
     "category": "bracelets",
+    "sold": false,
     "image": "/images/pieces/stone-bracelets-sunstone-sesame-jasper-set.jpg"
   },
   {
-    "title": "Gemstone Drop Earrings - $15.00-$20.00/pair - inquire about availability",
+    "title": "Gemstone Drop Earrings (Inquire about availability)",
     "category": "earrings",
+    "price": "$15.00–$20.00/pair",
+    "sold": false,
     "image": "/images/pieces/stone-earrings-gemstone-drop-earrings.jpg"
   },
   {
-    "title": "Hammered Wire Gemstone Earrings - $15.00, many stones available",
+    "title": "Hammered Wire Gemstone Earrings (Many stones available)",
     "category": "earrings",
+    "price": "$15.00",
+    "sold": false,
     "image": "/images/pieces/stone-earrings-hammered-wire-gemstone-earrings.jpg"
   },
   {
-    "title": "Multi-Gemstone Earrings - $25.00/pair ",
+    "title": "Multi-Gemstone Earrings",
     "category": "earrings",
+    "price": "$25.00/pair",
+    "sold": false,
     "image": "/images/pieces/stone-earrings-multi-gemstone-earrings.jpg"
   },
   {
-    "title": "4-Color Fringe Earrings, Purple Mist - $40.00",
+    "title": "4-Color Fringe Earrings, Purple Mist",
     "category": "seed-bead",
+    "price": "$40.00",
+    "sold": false,
     "image": "/images/pieces/beaded-4-color-fringe-earrings-purple-mist.jpg"
   },
   {
-    "title": "4-Color Team Spirit Fringe Earrings - SOLD",
+    "title": "4-Color Team Spirit Fringe Earrings",
     "category": "seed-bead",
+    "sold": true,
     "image": "/images/pieces/beaded-4-color-fringe-earrings-school-spirit.jpg"
   },
   {
-    "title": "Funfetti Earrings - $35.00",
+    "title": "Funfetti Earrings",
     "category": "seed-bead",
+    "price": "$35.00",
+    "sold": false,
     "image": "/images/pieces/beaded-funfetti-earrings.jpg"
   },
   {
-    "title": "Seed Bead ID Lariat - $30.00",
+    "title": "Seed Bead ID Lariat",
     "category": "seed-bead",
+    "price": "$30.00",
+    "sold": false,
     "image": "/images/pieces/beaded-seed-bead-id-lariat.jpg"
   },
   {
-    "title": "Fiesta Earrings - $40.00/pair",
+    "title": "Fiesta Earrings",
     "category": "seed-bead",
+    "price": "$40.00/pair",
+    "sold": false,
     "image": "/images/pieces/IMG_0803.jpeg"
   },
   {
-    "title": "Superheroine Earrings - CUSTOM, not available",
+    "title": "Superheroine Earrings (Custom, not available)",
     "category": "seed-bead",
+    "sold": false,
     "image": "/images/pieces/beaded-superhero-earrings.jpg"
   },
   {
-    "title": "Turquoise & Coral Necklace - SOLD",
+    "title": "Turquoise & Coral Necklace",
     "category": "custom",
+    "sold": true,
     "image": "/images/pieces/custom-turquoise-coral-necklace.jpg"
   },
   {
-    "title": "Black Rutilated Quartz & Onyx Set - SOLD",
+    "title": "Black Rutilated Quartz & Onyx Set",
     "category": "custom",
+    "sold": true,
     "image": "/images/pieces/custom-black-rutilated-quartz-onyx-set.jpg"
   },
   {
-    "title": "Children's Candy Bracelets - S, M, L, ages 4-12 - $10.00/each",
+    "title": "Children's Candy Bracelets (Sizes S, M, L, ages 4–12)",
     "category": "custom",
+    "price": "$10.00/each",
+    "sold": false,
     "image": "/images/pieces/IMG_0861.jpg"
   },
   {
-    "title": "Citrine Wire Link Necklace - SOLD",
+    "title": "Citrine Wire Link Necklace",
     "category": "custom",
+    "sold": true,
     "image": "/images/pieces/IMG_0780.jpg"
   },
   {
     "title": "Custom Pearl ID Lariat",
     "category": "custom",
+    "sold": false,
     "image": "/images/pieces/custom-custom-pearl-id-lariat.jpg"
   },
   {
     "title": "Lapis Lazuli & Pearl Set",
     "category": "custom",
+    "sold": false,
     "image": "/images/pieces/custom-lapis-lazuli-pearl-set.jpg"
   },
   {
-    "title": "Pearl & Gemstone Bracelets ",
+    "title": "Pearl & Gemstone Bracelets",
     "category": "custom",
+    "sold": false,
     "image": "/images/pieces/custom-pearl-gemstone-bracelets.jpg"
   },
   {
     "title": "Pearl & Lapis Small Earrings",
     "category": "custom",
+    "sold": false,
     "image": "/images/pieces/custom-pearl-lapis-small-earrings.jpg"
   },
   {
     "title": "Shell, Pearl, & Quartz Earrings",
     "category": "custom",
+    "sold": false,
     "image": "/images/pieces/custom-shell-pearl-quartz-earrings.jpg"
   },
   {
     "title": "Sterling & Turquoise Necklace",
     "category": "custom",
+    "sold": false,
     "image": "/images/pieces/custom-sterling-turquoise-necklace.jpg"
   },
   {
     "title": "Sunstone, Rock, & Shell Earrings",
     "category": "custom",
+    "sold": false,
     "image": "/images/pieces/custom-sunstone-rock-shell-earrings.jpg"
   },
   {
     "title": "Turquoise & Glass Earrings",
     "category": "custom",
+    "sold": false,
     "image": "/images/pieces/custom-turquoise-glass-earrings.jpg"
   },
   {
     "title": "Pearl & Multi-Gemstone Necklace",
     "category": "redesign",
+    "sold": false,
     "image": "/images/pieces/redesign-pearl-multi-gemstone-necklace.jpg"
   },
   {
     "title": "Black Beads with Garnet Spacers",
     "category": "redesign",
+    "sold": false,
     "description": "A customer's black beads, remade with garnet spacer beads.",
     "image": "/images/pieces/redesign-customer-s-black-beads-remade-with-garnet-spacer-beads.jpg"
   },
   {
     "title": "Black Beads with Rainbow Gemstones",
     "category": "redesign",
+    "sold": false,
     "description": "A customer's black beads, remade with rainbow gemstones.",
     "image": "/images/pieces/redesign-customer-s-black-beads-remade-with-rainbow-gemstones.jpg"
   },
   {
     "title": "Black Pearls, Restrung",
     "category": "redesign",
+    "sold": false,
     "description": "A customer's black pearls, restrung with spacer beads.",
     "image": "/images/pieces/redesign-customer-s-black-pearls-restrung-with-space-beads.jpg"
   },
   {
     "title": "Earrings with New Hardware",
     "category": "redesign",
+    "sold": false,
     "description": "A customer's earrings, with all of the hardware replaced in silver tone.",
     "image": "/images/pieces/redesign-customer-s-earrings-replaced-all-hardware-to-silver-toned.jpg"
   },
   {
     "title": "Peacock Feather & Turquoise Necklace",
     "category": "redesign",
+    "sold": false,
     "description": "Made from a customer's silver peacock feather necklace and dyed turquoise necklace.",
     "image": "/images/pieces/redesign-customer-s-silver-peacock-feather-necklace-and-dyed-turquoise-necklace.jpg"
   },
   {
-    "title": "4-color Team Spirit Fringe Earrings - $40.00",
+    "title": "4-color Team Spirit Fringe Earrings",
     "category": "seed-bead",
+    "price": "$40.00",
+    "sold": false,
     "image": "/images/pieces/IMG_0744.jpg"
   },
   {
-    "title": "Autumn Fringe Earrings - olive, brick red, brown, and gold - $40.00",
+    "title": "Autumn Fringe Earrings (Olive, brick red, brown, and gold)",
     "category": "seed-bead",
+    "price": "$40.00",
+    "sold": false,
     "image": "/images/pieces/IMG_0747.jpg"
   },
   {
-    "title": "Lime Margarita Fringe Earrings - $35.00 - SOLD",
+    "title": "Lime Margarita Fringe Earrings",
     "category": "seed-bead",
+    "price": "$35.00",
+    "sold": true,
     "image": "/images/pieces/IMG_0751.jpg"
   },
   {
-    "title": "Autumn Tassel Earrings - $35.00",
+    "title": "Autumn Tassel Earrings",
     "category": "seed-bead",
+    "price": "$35.00",
+    "sold": false,
     "image": "/images/pieces/IMG_0754.jpg"
   },
   {
-    "title": "18” Multi-Gemstone Necklace with 1” extender - $45.00/each (5 shown)",
+    "title": "18” Multi-Gemstone Necklace with 1” extender (5 shown)",
     "category": "necklaces",
+    "price": "$45.00/each",
+    "sold": false,
     "image": "/images/pieces/IMG_0848.jpg"
   },
   {
-    "title": "18.5” Seed Pearl, Sunstone, and Shell Necklace with 1” Extender - $55.00",
+    "title": "18.5” Seed Pearl, Sunstone, and Shell Necklace with 1” Extender",
     "category": "necklaces",
+    "price": "$55.00",
+    "sold": false,
     "image": "/images/pieces/IMG_0843.jpg"
   },
   {
-    "title": "18.5” Rose Quartz & Pearl Necklace with Sterling Silver Toggle Clasp - $65.00",
+    "title": "18.5” Rose Quartz & Pearl Necklace with Sterling Silver Toggle Clasp",
     "category": "necklaces",
+    "price": "$65.00",
+    "sold": false,
     "image": "/images/pieces/IMG_0845.jpg"
   },
   {
-    "title": "17.25” Garnet & Sterling Silver Necklace with 1” Extender - $70.00",
+    "title": "17.25” Garnet & Sterling Silver Necklace with 1” Extender",
     "category": "necklaces",
+    "price": "$70.00",
+    "sold": false,
     "image": "/images/pieces/IMG_0838.jpg"
   },
   {
-    "title": "18” Dalmatian Jasper & Black Jasper Necklace with Stainless Steel Toggle Clasp - $65.00",
+    "title": "18” Dalmatian Jasper & Black Jasper Necklace with Stainless Steel Toggle Clasp",
     "category": "necklaces",
+    "price": "$65.00",
+    "sold": false,
     "image": "/images/pieces/IMG_0841.jpg"
   },
   {
-    "title": "20.5” Labradorite, Lapis Lazuli, & Stainless Necklace with Sterling Silver Toggle Clasp & Lapis Drop - $75.00",
+    "title": "20.5” Labradorite, Lapis Lazuli, & Stainless Necklace with Sterling Silver Toggle Clasp & Lapis Drop",
     "category": "necklaces",
+    "price": "$75.00",
+    "sold": false,
     "image": "/images/pieces/IMG_0758.jpg"
   },
   {
-    "title": "17” Tanzanite, Pearl, and Stainless Steel Bead Necklace w/1” Extender - $50.00",
+    "title": "17” Tanzanite, Pearl, and Stainless Steel Bead Necklace w/1” Extender",
     "category": "necklaces",
+    "price": "$50.00",
+    "sold": false,
     "image": "/images/pieces/IMG_0854.jpg"
   },
   {
-    "title": "17.5” Amethyst Necklace w/1” Extender - $50.00",
+    "title": "17.5” Amethyst Necklace w/1” Extender",
     "category": "necklaces",
+    "price": "$50.00",
+    "sold": false,
     "image": "/images/pieces/IMG_0837.jpg"
   },
   {
-    "title": "18” Malachite & Stainless Steel Necklace - $40.00",
+    "title": "18” Malachite & Stainless Steel Necklace",
     "category": "necklaces",
+    "price": "$40.00",
+    "sold": false,
     "image": "/images/pieces/IMG_0844.jpg"
   },
   {
-    "title": "21” Coral, Stainless Steel, & Turquoise Necklace w/Sterling Silver Clasp - $60.00",
+    "title": "21” Coral, Stainless Steel, & Turquoise Necklace w/Sterling Silver Clasp",
     "category": "necklaces",
+    "price": "$60.00",
+    "sold": false,
     "image": "/images/pieces/IMG_0762.jpg"
   },
   {
-    "title": "20.75” Black Rutilated Quartz & Black Jasper w/Sterling Clasp & Drop - $70.00",
+    "title": "20.75” Black Rutilated Quartz & Black Jasper w/Sterling Clasp & Drop",
     "category": "necklaces",
+    "price": "$70.00",
+    "sold": false,
     "image": "/images/pieces/IMG_0759.jpg"
   },
   {
-    "title": "18” Clear Quartz, Stainless Steel, & Apatite w/1” Extender - $60.00",
+    "title": "18” Clear Quartz, Stainless Steel, & Apatite w/1” Extender",
     "category": "necklaces",
+    "price": "$60.00",
+    "sold": false,
     "image": "/images/pieces/IMG_0846.jpg"
   }
 ]
