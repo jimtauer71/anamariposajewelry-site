@@ -36,6 +36,12 @@ content:
               label: Custom Designs
             - name: redesign
               label: Re-Design (Remade & Refreshed)
+      - name: price
+        label: Price (optional, e.g. $50.00)
+        type: string
+      - name: sold
+        label: SOLD (tick when the piece has sold)
+        type: boolean
       - name: description
         label: Description (optional)
         type: text
