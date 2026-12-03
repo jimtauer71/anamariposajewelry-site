@@ -172,3 +172,14 @@ dialog.lightbox .close {
   width: 48px; height: 48px; border: 1px solid var(--bg); background: transparent; color: var(--bg); font: inherit; font-size: 26px; cursor: pointer;
 }
 .gallery-empty { margin: 0; color: var(--soft); font-style: italic; }
+
+/* Price and SOLD */
+.piece button { position: relative; }
+.sold-badge {
+  position: absolute; top: 12px; left: 12px;
+  background: var(--accent); color: var(--white);
+  font-family: var(--body); font-size: 12px; font-weight: 500; letter-spacing: 0.2em;
+  padding: 6px 10px 5px; line-height: 1;
+}
+.piece .price { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; font-size: 16px; font-weight: 400; color: var(--ink); }
+.piece .sold-tag { font-size: 12px; font-weight: 500; letter-spacing: 0.2em; color: var(--accent); }
