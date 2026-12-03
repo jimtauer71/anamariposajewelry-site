@@ -401,7 +401,7 @@
     "title": "17.5” Amethyst Necklace w/1” Extender",
     "category": "necklaces",
     "price": "$50.00",
-    "sold": false,
+    "sold": true,
     "image": "/images/pieces/IMG_0837.jpg"
   },
   {
@@ -429,7 +429,42 @@
     "title": "18” Clear Quartz, Stainless Steel, & Apatite w/1” Extender",
     "category": "necklaces",
     "price": "$60.00",
-    "sold": false,
+    "sold": true,
     "image": "/images/pieces/IMG_0846.jpg"
+  },
+  {
+    "title": "Labradorite & Lapis Lazuli Necklace w/Sterling Toggle Clasp",
+    "category": "necklaces",
+    "price": "$70.00",
+    "sold": false,
+    "image": "/images/pieces/IMG_0911.jpeg"
+  },
+  {
+    "title": "18.5\" Apatite & Lapis Lazuli Necklace w/Sterling Toggle Clasp",
+    "category": "necklaces",
+    "price": "$70.00",
+    "sold": false,
+    "image": "/images/pieces/IMG_0908.jpeg"
+  },
+  {
+    "title": "17.25\" Moonstone & Lapis Lazuli Necklace",
+    "category": "necklaces",
+    "price": "$55.00",
+    "sold": false,
+    "image": "/images/pieces/IMG_0909.jpeg"
+  },
+  {
+    "title": "21.5\" Amazonite & Pearl Necklace w/Sterling Toggle Clasp",
+    "category": "necklaces",
+    "price": "$60.00",
+    "sold": false,
+    "image": "/images/pieces/IMG_0907.jpeg"
+  },
+  {
+    "title": "19\" Amazonite, Pearl, & Shell Necklace w/1\" extender",
+    "category": "necklaces",
+    "price": "$65.00",
+    "sold": false,
+    "image": "/images/pieces/IMG_0842.jpeg"
   }
 ]
