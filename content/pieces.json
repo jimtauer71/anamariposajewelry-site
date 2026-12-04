@@ -167,7 +167,7 @@
     "image": "/images/pieces/stone-earrings-multi-gemstone-earrings.jpg"
   },
   {
-    "title": "4-Color Fringe Earrings, Purple Mist",
+    "title": "Large 4-Color Fringe Earrings, Purple Mist",
     "category": "seed-bead",
     "price": "$40.00",
     "sold": false,
@@ -176,14 +176,15 @@
   {
     "title": "4-Color Team Spirit Fringe Earrings",
     "category": "seed-bead",
+    "price": "$45.00",
     "sold": true,
     "image": "/images/pieces/beaded-4-color-fringe-earrings-school-spirit.jpg"
   },
   {
-    "title": "Funfetti Earrings",
+    "title": "Small Funfetti Earrings",
     "category": "seed-bead",
-    "price": "$35.00",
-    "sold": false,
+    "price": "$30.00",
+    "sold": true,
     "image": "/images/pieces/beaded-funfetti-earrings.jpg"
   },
   {
@@ -196,14 +197,15 @@
   {
     "title": "Fiesta Earrings",
     "category": "seed-bead",
-    "price": "$40.00/pair",
+    "price": "$35.00 to $40.00/pair",
     "sold": false,
+    "description": "Custom colors available - base color, special color combinations, metal colors - small $40.00, large $45.00",
     "image": "/images/pieces/IMG_0803.jpeg"
   },
   {
     "title": "Superheroine Earrings (Custom, not available)",
     "category": "seed-bead",
-    "sold": false,
+    "sold": true,
     "image": "/images/pieces/beaded-superhero-earrings.jpg"
   },
   {
@@ -240,13 +242,13 @@
   {
     "title": "Lapis Lazuli & Pearl Set",
     "category": "custom",
-    "sold": false,
+    "sold": true,
     "image": "/images/pieces/custom-lapis-lazuli-pearl-set.jpg"
   },
   {
     "title": "Pearl & Gemstone Bracelets",
     "category": "custom",
-    "sold": false,
+    "sold": true,
     "image": "/images/pieces/custom-pearl-gemstone-bracelets.jpg"
   },
   {
@@ -258,13 +260,13 @@
   {
     "title": "Shell, Pearl, & Quartz Earrings",
     "category": "custom",
-    "sold": false,
+    "sold": true,
     "image": "/images/pieces/custom-shell-pearl-quartz-earrings.jpg"
   },
   {
     "title": "Sterling & Turquoise Necklace",
     "category": "custom",
-    "sold": false,
+    "sold": true,
     "image": "/images/pieces/custom-sterling-turquoise-necklace.jpg"
   },
   {
@@ -276,13 +278,13 @@
   {
     "title": "Turquoise & Glass Earrings",
     "category": "custom",
-    "sold": false,
+    "sold": true,
     "image": "/images/pieces/custom-turquoise-glass-earrings.jpg"
   },
   {
     "title": "Pearl & Multi-Gemstone Necklace",
     "category": "redesign",
-    "sold": false,
+    "sold": true,
     "image": "/images/pieces/redesign-pearl-multi-gemstone-necklace.jpg"
   },
   {
@@ -302,21 +304,21 @@
   {
     "title": "Black Pearls, Restrung",
     "category": "redesign",
-    "sold": false,
+    "sold": true,
     "description": "A customer's black pearls, restrung with spacer beads.",
     "image": "/images/pieces/redesign-customer-s-black-pearls-restrung-with-space-beads.jpg"
   },
   {
     "title": "Earrings with New Hardware",
     "category": "redesign",
-    "sold": false,
+    "sold": true,
     "description": "A customer's earrings, with all of the hardware replaced in silver tone.",
     "image": "/images/pieces/redesign-customer-s-earrings-replaced-all-hardware-to-silver-toned.jpg"
   },
   {
     "title": "Peacock Feather & Turquoise Necklace",
     "category": "redesign",
-    "sold": false,
+    "sold": true,
     "description": "Made from a customer's silver peacock feather necklace and dyed turquoise necklace.",
     "image": "/images/pieces/redesign-customer-s-silver-peacock-feather-necklace-and-dyed-turquoise-necklace.jpg"
   },
