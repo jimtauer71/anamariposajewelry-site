@@ -170,7 +170,7 @@
     "title": "Large 4-Color Fringe Earrings, Purple Mist",
     "category": "seed-bead",
     "price": "$40.00",
-    "sold": false,
+    "sold": true,
     "image": "/images/pieces/beaded-4-color-fringe-earrings-purple-mist.jpg"
   },
   {
@@ -184,7 +184,7 @@
     "title": "Small Funfetti Earrings",
     "category": "seed-bead",
     "price": "$30.00",
-    "sold": true,
+    "sold": false,
     "image": "/images/pieces/beaded-funfetti-earrings.jpg"
   },
   {
