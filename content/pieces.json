@@ -254,7 +254,7 @@
   {
     "title": "Pearl & Lapis Small Earrings",
     "category": "custom",
-    "sold": false,
+    "sold": true,
     "image": "/images/pieces/custom-pearl-lapis-small-earrings.jpg"
   },
   {
@@ -351,7 +351,7 @@
     "image": "/images/pieces/IMG_0754.jpg"
   },
   {
-    "title": "18” Multi-Gemstone Necklace with 1” extender (5 shown)",
+    "title": "18” Multi-Gemstone Necklace with 1” extender (5 shown) - 1 available",
     "category": "necklaces",
     "price": "$45.00/each",
     "sold": false,
@@ -368,14 +368,14 @@
     "title": "18.5” Rose Quartz & Pearl Necklace with Sterling Silver Toggle Clasp",
     "category": "necklaces",
     "price": "$65.00",
-    "sold": false,
+    "sold": true,
     "image": "/images/pieces/IMG_0845.jpg"
   },
   {
     "title": "17.25” Garnet & Sterling Silver Necklace with 1” Extender",
     "category": "necklaces",
     "price": "$70.00",
-    "sold": false,
+    "sold": true,
     "image": "/images/pieces/IMG_0838.jpg"
   },
   {
@@ -396,7 +396,7 @@
     "title": "17” Tanzanite, Pearl, and Stainless Steel Bead Necklace w/1” Extender",
     "category": "necklaces",
     "price": "$50.00",
-    "sold": false,
+    "sold": true,
     "image": "/images/pieces/IMG_0854.jpg"
   },
   {
@@ -410,7 +410,7 @@
     "title": "18” Malachite & Stainless Steel Necklace",
     "category": "necklaces",
     "price": "$40.00",
-    "sold": false,
+    "sold": true,
     "image": "/images/pieces/IMG_0844.jpg"
   },
   {
@@ -452,7 +452,7 @@
     "title": "17.25\" Moonstone & Lapis Lazuli Necklace",
     "category": "necklaces",
     "price": "$55.00",
-    "sold": false,
+    "sold": true,
     "image": "/images/pieces/IMG_0909.jpeg"
   },
   {
@@ -466,7 +466,7 @@
     "title": "19\" Amazonite, Pearl, & Shell Necklace w/1\" extender",
     "category": "necklaces",
     "price": "$65.00",
-    "sold": false,
+    "sold": true,
     "image": "/images/pieces/IMG_0842.jpeg"
   }
 ]
