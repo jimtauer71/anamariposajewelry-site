@@ -146,11 +146,12 @@
     "image": "/images/pieces/stone-bracelets-sunstone-sesame-jasper-set.jpg"
   },
   {
-    "title": "Gemstone Drop Earrings (Inquire about availability)",
+    "title": "Silver-Filled Gemstone Drop Earrings",
     "category": "earrings",
-    "price": "$15.00–$20.00/pair",
+    "price": "$20.00/pair",
     "sold": false,
-    "image": "/images/pieces/stone-earrings-gemstone-drop-earrings.jpg"
+    "description": "Left to right: Pearl & Sodalite, Aventurine, Rose Quartz (2 available)",
+    "image": "/images/pieces/IMG_0955.jpeg"
   },
   {
     "title": "Hammered Wire Gemstone Earrings (Many stones available)",
@@ -330,25 +331,28 @@
     "image": "/images/pieces/IMG_0744.jpg"
   },
   {
-    "title": "Autumn Fringe Earrings (Olive, brick red, brown, and gold)",
+    "title": "Small Seed Bead Earrings - approx. 3.5\" from top of ear wire",
+    "category": "seed-bead",
+    "price": "$35.00",
+    "sold": false,
+    "description": "Left to right: White Fiesta; Pink Fiesta; Purple Chevron; Funfetti",
+    "image": "/images/pieces/IMG_0945.jpeg"
+  },
+  {
+    "title": "Large Fiesta Earrings - approx. 5\" from top of ear wire",
     "category": "seed-bead",
     "price": "$40.00",
     "sold": false,
-    "image": "/images/pieces/IMG_0747.jpg"
+    "description": "Left to right: Red Fiesta; Green Fiesta; Light Grey Fiesta; Cobalt Fiesta. Custom combinations available for $5.00 upcharge",
+    "image": "/images/pieces/IMG_0946.jpeg"
   },
   {
-    "title": "Lime Margarita Fringe Earrings",
-    "category": "seed-bead",
-    "price": "$35.00",
-    "sold": true,
-    "image": "/images/pieces/IMG_0751.jpg"
-  },
-  {
-    "title": "Autumn Tassel Earrings",
+    "title": "Tassel Earrings",
     "category": "seed-bead",
     "price": "$35.00",
     "sold": false,
-    "image": "/images/pieces/IMG_0754.jpg"
+    "description": "Cream, Navy, Turquoise & Terra Cotta; Cream, Olive, Brown, Maroon",
+    "image": "/images/pieces/IMG_0947.jpeg"
   },
   {
     "title": "18” Multi-Gemstone Necklace with 1” extender (5 shown) - 1 available",
@@ -468,5 +472,61 @@
     "price": "$65.00",
     "sold": true,
     "image": "/images/pieces/IMG_0842.jpeg"
+  },
+  {
+    "title": "Silver-Filled Gemstone Drop Earrings",
+    "category": "earrings",
+    "price": "$20.00 each",
+    "sold": false,
+    "description": "Left to right: Black Onyx; Dalmation Jasper & Black Onyx; Long Dalmation Jasper & Black Onyx; Long Howlite,Hematite, Snowflake Obsidian, & Black Onyx",
+    "image": "/images/pieces/IMG_0956.jpeg"
+  },
+  {
+    "title": "Silver-Filled Gemstone Earrings",
+    "category": "earrings",
+    "price": "$20.00/each",
+    "sold": false,
+    "description": "Left to right: Carnelian; Pearl & Lapis Lazuli; Pebbles; Labradorite",
+    "image": "/images/pieces/IMG_0957.jpeg"
+  },
+  {
+    "title": "Silver-Filled Gemstone Earrings",
+    "category": "earrings",
+    "price": "$20.00/each",
+    "sold": false,
+    "description": "Left to right: Amythyst; Long Jasper; Amethyst; Sunstone, Pebble, & Seashell",
+    "image": "/images/pieces/IMG_0958.jpeg"
+  },
+  {
+    "title": "Gold-Filled Gemstone Earrings",
+    "category": "earrings",
+    "price": "$20.00/each",
+    "sold": false,
+    "description": "Left to right: Leopardskin Jasper; Red Jasper & Lapis Lazuli; Rose Quartz; Leopardskin Jasper & Black Onyx",
+    "image": "/images/pieces/IMG_0951.jpeg"
+  },
+  {
+    "title": "Gold-Filled Gemstone Earrings",
+    "category": "earrings",
+    "price": "$20.00/each",
+    "sold": false,
+    "description": "Left to right: Sodalite; Amethyst; Rose Quartz; Rose Quartz",
+    "image": "/images/pieces/IMG_0952.jpeg"
+  },
+  {
+    "title": "Gold-Filled Gemstone Earrings",
+    "category": "earrings",
+    "price": "$20.00/each",
+    "sold": false,
+    "description": "Left to right: Fancy Jasper (3 different pairs); Tiger Eye",
+    "image": "/images/pieces/IMG_0953.jpeg"
+  },
+  {
+    "title": "Gold-Filled Gemstone Earrings",
+    "category": "earrings",
+    "price": "$20.00/each",
+    "sold": false,
+    "description": "Black Onyx, Leopardskin Jasper; Lapis Lazuli",
+    "image": "/images/pieces/IMG_0954.jpeg"
   }
 ]
