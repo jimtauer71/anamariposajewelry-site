@@ -191,9 +191,9 @@
   {
     "title": "Fiesta Earrings",
     "category": "seed-bead",
-    "price": "$35.00 to $40.00/pair",
+    "price": "Small - $35.00; Large $40.00",
     "sold": false,
-    "description": "Custom colors available - base color, special color combinations, metal colors - small $40.00, large $45.00",
+    "description": "Custom colors available - base color, special color combinations, metal colors - small $45.00, large $50.00",
     "image": "/images/pieces/IMG_0803.jpeg"
   },
   {
